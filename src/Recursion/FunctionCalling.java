@@ -10,10 +10,20 @@ public class FunctionCalling {
 ajay(5);
     }
 //Oton
+//    public static void ajay(int n){
+//        if(n==0) return;
+//
+//        ajay(n-1);
+//        System.out.print(n+" ");
+//    }
+
+
+    //decreasing then increasing
     public static void ajay(int n){
         if(n==0) return;
-
+        System.out.print(n+" ");
         ajay(n-1);
+        if(n==1) return;
         System.out.print(n+" ");
     }
 
